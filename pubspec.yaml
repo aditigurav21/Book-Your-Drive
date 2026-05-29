@@ -1,0 +1,29 @@
+
+name: soberbuddy_driver_booking
+description: SoberBuddy Driver Booking UI
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+# dependencies:
+#   flutter:
+#     sdk: flutter
+#   google_maps_flutter: ^2.5.0
+#   geolocator: ^10.1.0
+#   permission_handler: ^11.0.1
+#   intl: ^0.18.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  geolocator: ^10.1.0
+  intl: ^0.18.1
+  
+flutter:
+  uses-material-design: true
